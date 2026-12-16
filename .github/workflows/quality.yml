@@ -26,6 +26,10 @@ jobs:
         # One leg on an ordinary push; both on a tag, a pull request or a
         # manual run.
         python-version: ${{ (startsWith(github.ref, 'refs/tags/') || github.event_name != 'push') && fromJSON('["3.11", "3.13"]') || fromJSON('["3.13"]') }}
+    # For every step: a later `uv run` would follow .python-version and rebuild
+    # the environment without the extras.
+    env:
+      UV_PYTHON: ${{ matrix.python-version }}
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
@@ -42,8 +46,6 @@ jobs:
       # import.
       - name: Install from the lockfile
         run: uv sync --locked --all-extras --all-groups
-        env:
-          UV_PYTHON: ${{ matrix.python-version }}
 
       - name: Run the quality gate
         run: uv run codeality-py gate --json
