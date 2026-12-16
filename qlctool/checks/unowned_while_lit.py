@@ -41,8 +41,9 @@ def unowned_while_lit(
     stopped: frozenset[int] = frozenset(),
     evaluator: InstantEvaluator | None = None,
 ) -> bool:
-    """Whether some instant of this function lights the fixture with one of
-    `offsets` left to whatever the last writer put there.
+    """Whether some instant of this function lights the fixture with a stale offset.
+
+    That is, with one of `offsets` left to whatever the last writer put there.
     """
     active_evaluator = evaluator or InstantEvaluator(graph, groups)
     return any(

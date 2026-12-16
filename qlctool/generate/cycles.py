@@ -36,8 +36,10 @@ def cycles(
     builtins: GeneratedBuiltins,
     vocabulary: Names,
 ) -> None:
-    """Each group's own colour wheel and its matrix cycle. Both start the looks
-    sitting in the solo frames above, so both live in a plain frame.
+    """Each group's own colour wheel and its matrix cycle.
+
+    Both start the looks sitting in the solo frames above, so both live in a
+    plain frame.
     """
     cycles = frame(
         outer,

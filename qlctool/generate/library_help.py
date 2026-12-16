@@ -24,7 +24,9 @@ def library_help(
     has_matrices: bool,
     vocabulary: Names,
 ) -> None:
-    """A page of 180 buttons otherwise reads as something somebody is
+    """Write page 4's help lines.
+
+    A page of 180 buttons otherwise reads as something somebody is
     supposed to be using; `library_help_lines` picks the lines.
     """
     lines = library_help_lines(

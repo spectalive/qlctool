@@ -27,13 +27,14 @@ def speed_fader(
     builtins: GeneratedBuiltins,
     vocabulary: Names,
 ) -> None:
-    """The hand-built console's "Strobo LED Effect Speed", whose slider sat
-    at 253 with the show's own sequence stepping 160-255. The channel is in
-    the Speed group, so it is LTP, not HTP: the slider monitors the running
-    value until somebody moves it, and from then on its Override fader wins
-    outright - at zero too, which is the slowest, not "the cycle's" - until
-    the red reset X hands the channel back (`VCSlider::writeDMXLevel`;
-    cross-audit, 2026-09-02).
+    """The hand-built console's "Strobo LED Effect Speed" fader.
+
+    Its slider sat at 253 with the show's own sequence stepping 160-255. The
+    channel is in the Speed group, so it is LTP, not HTP: the slider monitors
+    the running value until somebody moves it, and from then on its Override
+    fader wins outright - at zero too, which is the slowest, not "the
+    cycle's" - until the red reset X hands the channel back
+    (`VCSlider::writeDMXLevel`; cross-audit, 2026-09-02).
     """
     if not builtins.speed_channels:
         return

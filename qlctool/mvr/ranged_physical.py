@@ -1,5 +1,6 @@
-"""The physical span of one ranged function: strobe Hz from `Res1`/`Res2`,
-wheel spin in rpm, a shutter's open-or-closed.
+"""The physical span of one ranged function.
+
+Strobe Hz from `Res1`/`Res2`, wheel spin in rpm, a shutter's open-or-closed.
 """
 
 from ..capability import Capability

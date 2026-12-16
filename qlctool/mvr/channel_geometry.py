@@ -1,5 +1,7 @@
-"""The geometry a DMX channel drives: its head's beam, the yoke, the head, or
-the parent of every beam when no head claims it.
+"""The geometry a DMX channel drives.
+
+That is its head's beam, the yoke, the head, or the parent of every beam when
+no head claims it.
 """
 
 from .. import roles

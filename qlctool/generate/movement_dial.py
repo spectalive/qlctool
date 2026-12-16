@@ -36,10 +36,10 @@ def movement_dial(
     pad_bindings: Mapping[str, int],
     vocabulary: Names,
 ) -> None:
-    """The movement dial stays with the direct controls and on the same tap key
-    as page 1's tempo. It re-times each rotation AND the EFX under it, chaser
-    fade included, so the figure stays the same fraction of its step whatever
-    the room is doing.
+    """The movement dial, with the direct controls and on page 1's tempo tap key.
+
+    It re-times each rotation AND the EFX under it, chaser fade included, so
+    the figure stays the same fraction of its step whatever the room is doing.
     """
     if not movement_functions:
         return

@@ -29,7 +29,9 @@ def console_outer_frame(
     pad_bindings: Mapping[str, int],
     vocabulary: Names,
 ) -> etree._Element:
-    """When a pad profile is given, its arrow buttons page the console: a
+    """Build the console's outer, paged frame.
+
+    When a pad profile is given, its arrow buttons page the console: a
     frame's Next Page is external control 0 and Previous Page is 1 (qmlui
     vcframe.h). Without a pad, nothing is bound.
     """

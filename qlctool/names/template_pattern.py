@@ -5,7 +5,9 @@ from string import Formatter
 
 
 def template_pattern(text: str) -> re.Pattern[str]:
-    """ "the panels' {count} effects" matches "the panels' 42 effects"; a plain name, itself.
+    """A regular expression matching every name a template renders.
+
+    "the panels' {count} effects" matches "the panels' 42 effects"; a plain name, itself.
 
     The literals are unescaped as `render` unescapes them ("{{" reads "{"), and
     each field matches any non-empty text.

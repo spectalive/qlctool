@@ -41,7 +41,9 @@ def bank_column(
     mix_code: Mapping[str, str],
     vocabulary: Names,
 ) -> int:
-    """The banks are one frame per fixture group, and the number of groups is
+    """Draw page 3's colour bank column.
+
+    The banks are one frame per fixture group, and the number of groups is
     not a constant: a fifth group (the two MAC WASH, 2026-08-31) pushed this
     column and everything under it off the bottom of the screen, which the
     `consola` rule reported and the generator's own "fits on one screen" line

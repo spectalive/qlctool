@@ -1,5 +1,6 @@
-"""The wheel position that comes closest to a palette colour, on a fixture
-whose colour is a wheel and not three channels.
+"""The wheel position that comes closest to a palette colour.
+
+It serves a fixture whose colour is a wheel and not three channels.
 
 The four BEAM 230W 7R have no RGB: their colour is a wheel of fifteen named
 positions, so a scene that paints the rig red cannot reach them the way it

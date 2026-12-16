@@ -42,7 +42,9 @@ def matrix_frame(
     has_panels: bool,
     vocabulary: Names,
 ) -> None:
-    """No matrix to press (a rig of two panels, 2026-09-26): no frame, and no
+    """Draw page 4's matrices frame.
+
+    No matrix to press (a rig of two panels, 2026-09-26): no frame, and no
     caption promising patterns on them.
     """
     if not any(generated.matrix_ids for generated in matrices):

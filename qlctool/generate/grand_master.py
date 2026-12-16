@@ -36,8 +36,10 @@ def grand_master(
     pad_bindings: Mapping[str, int],
     vocabulary: Names,
 ) -> None:
-    """Below the audio triggers (they end at y=440): the left column is full,
-    four colour banks deep.
+    """Draw the GrandMaster fader and the bass hit beside it, below the audio triggers.
+
+    The audio triggers end at y=440; the left column is full, four colour banks
+    deep.
     """
     grand_master_y = 450
     # The bass bar's target has to be a widget (SpectrumBar presses widgets,

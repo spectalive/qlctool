@@ -1,5 +1,6 @@
 """2026-10-21: the actual Art-Net stream must keep every 7R white during Flash."""
 
+import contextlib
 import json
 import socket
 import time
@@ -41,10 +42,8 @@ def test_2026_10_21_artnet_keeps_all_7r_white_until_the_master_timeout(tmp_path)
                 link.send("12|255")  # Override Flash, never released by this client
                 settle_until = time.monotonic() + 0.75
                 while time.monotonic() < settle_until:
-                    try:
+                    with contextlib.suppress(TimeoutError):
                         receiver.recvfrom(2048)
-                    except TimeoutError:
-                        pass
                 held = []
                 capture_until = time.monotonic() + 2
                 while time.monotonic() < capture_until:

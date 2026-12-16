@@ -41,11 +41,9 @@ ignore = [
   # baseline found on arrival, not a decision. Fix a family, delete its line;
   # never add one. 424 findings total.
   "D1",       # 142 undocumented public modules, classes, methods, functions
-  "D205", "D210",  # 10 docstring layout
   "PLR0913", "PLR0917",  # 104 generators taking one keyword per show parameter
   "PLR0911", "PLR0912", "PLR0915",  # 12 oversized functions
   "PLR2004",  # 26 magic values, mostly DMX channel numbers and QLC+ constants
-  "PLW2901", "SIM105",  # 2
 
   # Conflicts with the formatter; keeping these on fights ruff format forever.
   "E501", "W191", "E111", "E114", "E117", "D206", "D300", "COM812", "ISC001",

@@ -1,5 +1,6 @@
-"""The physical value of one channel set: 0 for a closed shutter or a prism
-out of the beam, 1 for open or in, from the preset or the range's name.
+"""The physical value of one channel set, from the preset or the range's name.
+
+0 for a closed shutter or a prism out of the beam, 1 for open or in.
 """
 
 from ..capability import Capability

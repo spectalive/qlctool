@@ -23,11 +23,13 @@ def add_matrix(
     duration: int,
     chaser_max_hold: int,
 ) -> tuple[int, int]:
-    """Build one RGBMatrix, add it to the workspace, and hand back what both
-    call sites in `generate_matrix_effects` need next: its function id, and the
-    hold one full pass of it needs. The base cross-product and a curated
-    one-off recipe differ only in what they loop over and whether every result
-    is stepped - this is the build-and-append shape both of them share.
+    """Build one RGBMatrix and add it to the workspace.
+
+    Hand back what both call sites in `generate_matrix_effects` need next: its
+    function id, and the hold one full pass of it needs. The base cross-product
+    and a curated one-off recipe differ only in what they loop over and whether
+    every result is stepped - this is the build-and-append shape both of them
+    share.
     """
     frame_ms, pass_ms = matrix_pace(algorithm, width, height, duration, chaser_max_hold)
     fid = next_function_id(workspace.root)

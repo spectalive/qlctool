@@ -22,7 +22,9 @@ def intensity(
     y: int,
     vocabulary: Names,
 ) -> None:
-    """A rig with no fader dimmer and no fixture strobe has nothing for this
+    """Draw page 3's intensity chases and the fixture strobe.
+
+    A rig with no fader dimmer and no fixture strobe has nothing for this
     frame to hold (2026-09-26, round G), so it is not drawn empty.
     """
     if not has_intensity:

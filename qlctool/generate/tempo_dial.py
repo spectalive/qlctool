@@ -33,10 +33,11 @@ def tempo_dial(
     pad_bindings: Mapping[str, int],
     vocabulary: Names,
 ) -> None:
-    """The tempo dial, where the operator is looking, with the hand-built
-    console's tap key. Each layer carries its own multiplier - see
-    `beat_multiplier` - so one tap re-times all of them and none of them
-    loses its proportion to the rest.
+    """The tempo dial, where the operator is looking.
+
+    It carries the hand-built console's tap key. Each layer carries its own
+    multiplier - see `beat_multiplier` - so one tap re-times all of them and
+    none of them loses its proportion to the rest.
     """
     if not tempo_functions and not bpm_tap:
         return

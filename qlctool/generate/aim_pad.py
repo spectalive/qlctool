@@ -25,7 +25,9 @@ def aim_pad(
     mover_fixture_ids: Sequence[int],
     vocabulary: Names,
 ) -> None:
-    """The outer frame is 892px tall, so the pad leaves the same 6px inset at
+    """Draw page 3's aiming pad, directly below the beam wheel.
+
+    The outer frame is 892px tall, so the pad leaves the same 6px inset at
     its bottom after taking the space released by moving the wheel up
     (2026-09-03). A rig with nothing that pans and tilts gets no pad to aim
     nothing with.

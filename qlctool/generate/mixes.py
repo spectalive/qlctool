@@ -39,7 +39,9 @@ def mixes(
     mix_code: Mapping[str, str],
     vocabulary: Names,
 ) -> None:
-    """Held with ForceLTP like the banks (2026-09-02): a two-colour scene on a
+    """Draw page 4's frame of two-colour mixes.
+
+    Held with ForceLTP like the banks (2026-09-02): a two-colour scene on a
     Toggle adds to the running state's colour instead of showing its own.
     The blue/red pair lives on the bank's keys 9/0 (restored 2026-08-28); a
     second button here would always look off. A rig whose banks hold no

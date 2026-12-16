@@ -8,9 +8,10 @@ from ..hue_distance import hue_distance
 
 
 def opposite_split(seats: Sequence[int], colours: Sequence[RGB]) -> bool:
-    """True when some rotation of `colours` over these seats gives exactly two
-    distinct colours `COMPLEMENTARY_FROM` or more apart - what
-    `rule_split_complementary` reports.
+    """True when some rotation of `colours` gives a complementary split.
+
+    That is, these seats show exactly two distinct colours `COMPLEMENTARY_FROM`
+    or more apart - what `rule_split_complementary` reports.
     """
     count = len(colours)
     for offset in range(count):

@@ -32,12 +32,13 @@ def haze_row(
     hazes: bool,
     vocabulary: Names,
 ) -> None:
-    """The haze rhythm, on the page the operator is looking at. Solo, because
-    two timers on one pump is twice the haze: pressing a rhythm stops the one
-    that was running, and pressing the running one again stops the haze
-    altogether. The vertical columns are not here and never will be - those
-    only fire while HUMO VERT is held down (`rule_held_column`). No haze
-    machine, no row: an empty solo frame is a promise (`marco vacio`).
+    """The haze rhythm, on the page the operator is looking at.
+
+    Solo, because two timers on one pump is twice the haze: pressing a rhythm
+    stops the one that was running, and pressing the running one again stops
+    the haze altogether. The vertical columns are not here and never will
+    be - those only fire while HUMO VERT is held down (`rule_held_column`). No
+    haze machine, no row: an empty solo frame is a promise (`marco vacio`).
     """
     if not hazes:
         return

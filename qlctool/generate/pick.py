@@ -1,5 +1,7 @@
-"""One manual pick. `mark` is the family's glyph, so a full page of picks
-still says which family each tile belongs to (owner, 2026-09-22).
+"""One manual pick.
+
+`mark` is the family's glyph, so a full page of picks still says which family
+each tile belongs to (owner, 2026-09-22).
 """
 
 from collections.abc import Callable, Mapping

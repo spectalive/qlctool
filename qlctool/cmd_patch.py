@@ -23,8 +23,10 @@ from .workspace import Workspace
 
 
 def cmd_patch(args: argparse.Namespace) -> int:
-    """Inspect or edit the patch. Addresses on the command line are 1-based,
-    the way QLC+ shows them; the file stores them 0-based.
+    """Inspect or edit the patch.
+
+    Addresses on the command line are 1-based, the way QLC+ shows them; the
+    file stores them 0-based.
     """
     src = Path(args.workspace)
     ws = Workspace.load(src)

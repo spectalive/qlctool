@@ -4,5 +4,8 @@ from string import Formatter
 
 
 def template_fields(text: str) -> tuple[str, ...]:
-    """ "Golpe {colour}" -> ("colour",); a plain name -> ()."""
+    """The field names in a name template.
+
+    "Golpe {colour}" -> ("colour",); a plain name -> ().
+    """
     return tuple(field for _, field, _, _ in Formatter().parse(text) if field is not None)

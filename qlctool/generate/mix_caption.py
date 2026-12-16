@@ -7,7 +7,9 @@ from collections.abc import Mapping
 
 
 def mix_caption(name: str, mix_code: Mapping[str, str]) -> str:
-    """ "Rojo / Azul PAR" reads as "Ro/Az" on a 44px button.
+    """Caption a mix button with a two-letter code per colour.
+
+    "Rojo / Azul PAR" reads as "Ro/Az" on a 44px button.
 
     Two letters, not one: Azul and Amarillo both start with an A, so a
     one-letter code gave six pairs of buttons the same label.

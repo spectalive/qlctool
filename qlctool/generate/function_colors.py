@@ -1,5 +1,6 @@
-"""The colour each SMC-PAD function wears - on the pad's LED and on its console
-button, so the two read as the same surface.
+"""The colour each SMC-PAD function wears, on the pad's LED and its console button.
+
+Both wear the same colour so the two read as the same surface.
 
 One RGB per master function, keyed by its catalogue identifier. The live
 console paints the button this colour; the LED bridge (`qlc_led_bridge.swift`
