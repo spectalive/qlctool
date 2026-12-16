@@ -63,6 +63,10 @@ show_missing = true
 skip_covered = true
 fail_under = 95
 
+# `uv run codeality-py` has to find the tools of the quality group.
+[tool.uv]
+default-groups = ["quality"]
+
 [dependency-groups]
 quality = [
   "syntopica-codeality-py>=0.2.4,<1",
