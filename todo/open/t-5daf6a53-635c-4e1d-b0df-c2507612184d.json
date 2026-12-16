@@ -7,6 +7,7 @@
   "type": "untriaged",
   "priority": "untriaged",
   "notes": [
-    "point those wheels at extra-free copies appended after the last function."
+    "point those wheels at extra-free copies appended after the last function.",
+    "An unfinished change for this exists (16 files changed, 338 insertions(+), 31 deletions(-), 2026-10-30): branch bot/120e28aa-the-first-bank-s-wheels-colour-t, commit 9208db2426, kept in the owner's 2026-12-16 git archive as mini/qlctool.bundle; conflicts in 2 file(s) on 2026-12-17. Review verdict reject: The change unconditionally implements an 'if it bites' follow-up without evidence that condition occurred or owner acceptance. Updating tests/vibra_baseline.json bypasses the explicit owner-acceptance requirement documented in tests/test_vibra_byte_identity.py:5-6. - TODO_LOG.md:11-13 marks completion using CODEALITY_PY_TEST_BUDGET_SECONDS=900. The reported 129.7 seconds exceeds the required 120-second local budget; this weakens verification and does not justify closing the item. Rerun the full gate without that override. - Independent verification passed 15 selected pytest tests, six in-memory byte-identical regenerations, check_workspace on all three shows, tadu doctor ., and git diff --check. These support implementation correctness but do not resolve the authorization and gate failures."
   ]
 }
