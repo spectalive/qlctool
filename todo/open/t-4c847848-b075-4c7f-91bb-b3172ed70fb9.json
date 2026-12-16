@@ -17,6 +17,7 @@
     "next step, when one is rigged: a level that dims a fixture whose only",
     "intensity path is a combined dimmer/strobe channel writes the dimmer range",
     "value for that level, with a `check` rule that compares its brightness to",
-    "the level's."
+    "the level's.",
+    "2026-12-16: branch bot/f3c170b2 (3c655117a7) retired unmerged; it is in ~/Backups/git-archive-2026-12-16/qlctool.bundle. Reusable for the spare fixtures: the percentage parsing and dimmer range helpers, with a guard for a zero-width range. Not safe as it was: on an inverted range the grand master at 40 made Ambiente brighter, and it regenerated frozen Vibra shows without the owner's acceptance. Check grand master, HTP overlaps, fades, strobe release and blackout on the rig first."
   ]
 }
