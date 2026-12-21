@@ -22,4 +22,4 @@ pre-push:
     1-secrets:
       run: gitleaks git --no-banner --redact --log-opts="HEAD --branches --not --remotes=origin"
     2-gate:
-      run: uv run codeality-py gate
+      run: uv run --python 3.13 --all-extras codeality-py gate
