@@ -4,8 +4,12 @@
   "title": "CI's 3.11 leg uses 55-83% of its test budget (2026-09-25)",
   "state": "pending",
   "category": "general",
-  "type": "untriaged",
-  "priority": "untriaged",
+  "type": "test",
+  "priority": "normal",
+  "kind": "task",
+  "labels": [
+    "validation"
+  ],
   "notes": [
     "476.8 s",
     "",
@@ -56,6 +60,10 @@
     "on 3.13 (job 519 s). Since 15ac3a1 only a tag, a pull request or a manual",
     "run starts the 3.11 leg, so readings arrive one per release.",
     "Smallest next step: read the next CI runs' 3.11 leg against 900 s; close",
-    "below 50% (450 s) on three runs in a row."
+    "below 50% (450 s) on three runs in a row.",
+    "2026-12-26: Referenced changes present in local history: `e8a8ae3`, `15ac3a1`, `fe126b1`. Next check from the existing record: read the next CI runs' 3.11 leg against 900 s; close below 50% (450 s) on three runs in a row."
+  ],
+  "done_when": [
+    "Record the input, the expected result and the actual result for the named check."
   ]
 }

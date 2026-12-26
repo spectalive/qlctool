@@ -4,8 +4,12 @@
   "title": "Verify desk bursts on the rig (2026-09-13)",
   "state": "in_progress",
   "category": "general",
-  "type": "untriaged",
-  "priority": "untriaged",
+  "type": "test",
+  "priority": "normal",
+  "kind": "task",
+  "labels": [
+    "hardware-check"
+  ],
   "notes": [
     "Normal API priority",
     "",
@@ -22,6 +26,10 @@
     "gained a maximum Flash hold, all 25 desk hits gained priority, the three",
     "shipped shows passed the checks, and loopback Art-Net kept all four 7R wheels",
     "white during Fiesta's Flash before returning to colour after expiry. Next:",
-    "measure colour, shutter, smoke and expiry at the physical FT232R output."
+    "measure colour, shutter, smoke and expiry at the physical FT232R output.",
+    "2026-12-26: Referenced in this checkout: `docs/2026-09-13-desk-bursts-findings.md`."
+  ],
+  "done_when": [
+    "Record the hardware and configuration used, the input applied and the observed output on the device."
   ]
 }

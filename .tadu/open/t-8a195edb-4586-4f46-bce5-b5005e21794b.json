@@ -1,11 +1,15 @@
 {
   "tadu": 2,
   "id": "t-8a195edb-4586-4f46-bce5-b5005e21794b",
-  "title": "**The ruff ratchet in `ruff.toml` (moved from vibra-lighting,",
+  "title": "Reduce the remaining Ruff exceptions in ruff.toml",
   "state": "pending",
   "category": "general",
-  "type": "untriaged",
-  "priority": "untriaged",
+  "type": "chore",
+  "priority": "normal",
+  "kind": "task",
+  "labels": [
+    "hardware-check"
+  ],
   "notes": [
     "2026-09-26).** `ruff check` and `ruff format --check` are clean, so what is",
     "left is the ignore list, counted with `ruff check . --select <codes>",
@@ -20,6 +24,11 @@
     "is a permanent ignore), D205/D210 29, PLR0913/PLR0917 223, PLR0911/0912/0915",
     "22, PLR2004 45, RUF005/RUF059 0, PLW2901/SIM105 0. Smallest next step: drop",
     "PLW2901 and SIM105 from `ignore` (0 findings), then take D205/D210.",
-    "2026-12-16: D205, D210, PLW2901 and SIM105 are cleared and left the ignore list. D1, PLR0911/0912/0913/0915/0917 and PLR2004 remain."
+    "2026-12-16: D205, D210, PLW2901 and SIM105 are cleared and left the ignore list. D1, PLR0911/0912/0913/0915/0917 and PLR2004 remain.",
+    "2026-12-26: Referenced changes present in local history: `72bde18`, `96988c0`. Referenced in this checkout: `ruff.toml`.",
+    "Original summary: **The ruff ratchet in `ruff.toml` (moved from vibra-lighting,"
+  ],
+  "done_when": [
+    "Record the hardware and configuration used, the input applied and the observed output on the device."
   ]
 }

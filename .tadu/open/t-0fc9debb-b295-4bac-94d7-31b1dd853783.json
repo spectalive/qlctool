@@ -4,8 +4,12 @@
   "title": "**Verify the combined HTP dimmer/strobe hit on the spare rig (C2b, measured",
   "state": "in_progress",
   "category": "general",
-  "type": "untriaged",
-  "priority": "untriaged",
+  "type": "test",
+  "priority": "normal",
+  "kind": "task",
+  "labels": [
+    "validation"
+  ],
   "notes": [
     "2026-09-27).** The tablet's bursts were Chasers started with",
     "`setFunctionStatus`, so the button's ForceLTP did not apply, and on the",
@@ -35,6 +39,10 @@
     "100-0%), so under HTP two concurrent level writers give the darker dim,",
     "not the brighter; a grand master in Intensity mode scales 8 down into",
     "0-7 \"Closed\" instead of dimming; and a fade passes through \"Closed\" on",
-    "its way to 100%."
+    "its way to 100%.",
+    "2026-12-26: Next check from the existing record: measure this spare fixture's combined channel during a strobe hit, release, and blackout on the physical rig."
+  ],
+  "done_when": [
+    "Record the input, the expected result and the actual result for the named check."
   ]
 }
